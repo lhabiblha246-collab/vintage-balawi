@@ -1,0 +1,415 @@
+[
+  {
+    "ref": "VY-0001",
+    "sample": true,
+    "category": "jackets",
+    "gender": "men",
+    "name": {
+      "ary": "جاكيط ديال الجلد بلون كونياك",
+      "ar": "سترة جلدية بلون الكونياك",
+      "fr": "Blouson en cuir cognac",
+      "en": "Cognac leather bomber"
+    },
+    "description": {
+      "ary": "جاكيط بلون بني دافي بالمطاط فاليدين ومن التحت. فيها شوية ديال التكميش عند المرافق.",
+      "ar": "سترة بلون بني دافئ بأطراف مطاطية. بها تجاعيد خفيفة عند المرفقين.",
+      "fr": "Blouson marron chaud à finitions côtelées. Légers plis aux coudes.",
+      "en": "Warm brown bomber with ribbed trims. Light creasing at the elbows."
+    },
+    "priceMad": 950,
+    "priceEur": 89,
+    "condition": "very-good",
+    "variants": [
+      {
+        "size": "L",
+        "color": {
+          "ary": "بني",
+          "ar": "بني",
+          "fr": "Marron",
+          "en": "Brown"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 61
+      },
+      {
+        "key": "length",
+        "cm": 68
+      },
+      {
+        "key": "sleeve",
+        "cm": 63
+      }
+    ],
+    "images": [
+      "VY-0001.jpg",
+      "VY-0001-detail.jpg"
+    ],
+    "popular": true,
+    "featured": true
+  },
+  {
+    "ref": "VY-0002",
+    "sample": true,
+    "category": "tshirts",
+    "gender": "men",
+    "name": {
+      "ary": "تيشورت كحل بطبعة قديمة",
+      "ar": "قميص أسود بطبعة قديمة",
+      "fr": "T-shirt noir délavé à motif",
+      "en": "Washed black graphic tee"
+    },
+    "description": {
+      "ary": "تيشورت ديال القطن رطب ولونو باهت. الطبعة مشققة وكاينة لطخة صغيرة من التحت.",
+      "ar": "قميص قطني ناعم بلون باهت. الطبعة متشققة وتوجد بقعة صغيرة قرب الحافة.",
+      "fr": "T-shirt en coton souple et délavé. Impression craquelée et petite marque près de l'ourlet.",
+      "en": "Soft faded cotton tee. Cracked print and a small mark near the hem."
+    },
+    "priceMad": 300,
+    "priceEur": 28,
+    "condition": "good",
+    "variants": [
+      {
+        "size": "M",
+        "color": {
+          "ary": "كحل",
+          "ar": "أسود",
+          "fr": "Noir",
+          "en": "Black"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 53
+      },
+      {
+        "key": "length",
+        "cm": 70
+      },
+      {
+        "key": "sleeve",
+        "cm": 21
+      }
+    ],
+    "images": [
+      "VY-0002.jpg",
+      "VY-0002-detail.jpg"
+    ]
+  },
+  {
+    "ref": "VY-0003",
+    "sample": true,
+    "category": "denim",
+    "gender": "women",
+    "name": {
+      "ary": "سروال دجين أزرق مستقيم",
+      "ar": "سروال جينز أزرق مستقيم",
+      "fr": "Jean droit bleu",
+      "en": "Mid-blue straight jeans"
+    },
+    "description": {
+      "ary": "سروال طالع من الخصر بقصة مستقيمة ودجين قاصح.",
+      "ar": "سروال بخصر مرتفع وقصة مستقيمة من الدنيم المتين.",
+      "fr": "Jean droit taille haute en denim rigide.",
+      "en": "High-rise straight leg in rigid denim."
+    },
+    "priceMad": 490,
+    "priceEur": 45,
+    "condition": "excellent",
+    "variants": [
+      {
+        "size": "W28 L30",
+        "color": {
+          "ary": "زرق",
+          "ar": "أزرق",
+          "fr": "Bleu",
+          "en": "Blue"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "waist",
+        "cm": 36
+      },
+      {
+        "key": "rise",
+        "cm": 29
+      },
+      {
+        "key": "inseam",
+        "cm": 76
+      }
+    ],
+    "images": [
+      "VY-0003.jpg",
+      "VY-0003-detail.jpg"
+    ],
+    "popular": true
+  },
+  {
+    "ref": "VY-0004",
+    "sample": true,
+    "category": "coats",
+    "gender": "women",
+    "name": {
+      "ary": "مانطو ديال الصوف بلون الجمل",
+      "ar": "معطف صوف جملي",
+      "fr": "Manteau en laine camel",
+      "en": "Camel wool overcoat"
+    },
+    "description": {
+      "ary": "مانطو طويل بصف واحد ديال الصدايف وجوج جيوب.",
+      "ar": "معطف طويل بصف واحد من الأزرار وجيبين.",
+      "fr": "Long manteau droit à deux poches.",
+      "en": "Long single-breasted coat with two pockets."
+    },
+    "priceMad": 1190,
+    "priceEur": 110,
+    "condition": "excellent",
+    "variants": [
+      {
+        "size": "M",
+        "color": {
+          "ary": "بلون الجمل",
+          "ar": "جملي",
+          "fr": "Camel",
+          "en": "Camel"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 56
+      },
+      {
+        "key": "length",
+        "cm": 108
+      },
+      {
+        "key": "sleeve",
+        "cm": 60
+      }
+    ],
+    "images": [
+      "VY-0004.jpg",
+      "VY-0004-detail.jpg"
+    ],
+    "popular": true,
+    "featured": true
+  },
+  {
+    "ref": "VY-0005",
+    "sample": true,
+    "category": "hoodies",
+    "gender": "men",
+    "name": {
+      "ary": "هودي خضر غامق",
+      "ar": "سويتشرت أخضر بقلنسوة",
+      "fr": "Sweat à capuche vert forêt",
+      "en": "Forest green hoodie"
+    },
+    "description": {
+      "ary": "هودي تقيل بجيب من القدام. اللون باهت شوية.",
+      "ar": "سويتشرت سميك بجيب أمامي. اللون باهت قليلا.",
+      "fr": "Sweat épais à poche kangourou. Couleur légèrement passée.",
+      "en": "Heavyweight hoodie with a kangaroo pocket. Gentle fading."
+    },
+    "priceMad": 420,
+    "priceEur": 39,
+    "condition": "very-good",
+    "variants": [
+      {
+        "size": "XL",
+        "color": {
+          "ary": "خضر",
+          "ar": "أخضر",
+          "fr": "Vert",
+          "en": "Green"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 64
+      },
+      {
+        "key": "length",
+        "cm": 71
+      },
+      {
+        "key": "sleeve",
+        "cm": 62
+      }
+    ],
+    "images": [
+      "VY-0005.jpg",
+      "VY-0005-detail.jpg"
+    ]
+  },
+  {
+    "ref": "VY-0006",
+    "sample": true,
+    "category": "knitwear",
+    "gender": "women",
+    "name": {
+      "ary": "تريكو بيج بالضفاير",
+      "ar": "كنزة بيج بنقشة ضفائر",
+      "fr": "Pull torsadé écru",
+      "en": "Ecru cable knit"
+    },
+    "description": {
+      "ary": "تريكو بعنق مدور ونقشة بارزة. فيه شوية ديال الوبر.",
+      "ar": "كنزة برقبة مستديرة ونقشة بارزة. بها وبر خفيف.",
+      "fr": "Pull col rond torsadé. Léger boulochage.",
+      "en": "Crew-neck cable knit. Slight pilling."
+    },
+    "priceMad": 450,
+    "priceEur": 42,
+    "condition": "very-good",
+    "variants": [
+      {
+        "size": "S",
+        "color": {
+          "ary": "بيج",
+          "ar": "بيج",
+          "fr": "Écru",
+          "en": "Ecru"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 50
+      },
+      {
+        "key": "length",
+        "cm": 58
+      },
+      {
+        "key": "sleeve",
+        "cm": 59
+      }
+    ],
+    "images": [
+      "VY-0006.jpg",
+      "VY-0006-detail.jpg"
+    ]
+  },
+  {
+    "ref": "VY-0007",
+    "sample": true,
+    "category": "shirts",
+    "gender": "men",
+    "name": {
+      "ary": "قميجة ديال القطيفة",
+      "ar": "قميص مخمل مضلع",
+      "fr": "Chemise en velours côtelé",
+      "en": "Corduroy overshirt"
+    },
+    "description": {
+      "ary": "قميجة تقيلة بالصدايف وجيب فالصدر.",
+      "ar": "قميص سميك بأزرار وجيب على الصدر.",
+      "fr": "Surchemise boutonnée avec poche poitrine.",
+      "en": "Button-front overshirt with a chest pocket."
+    },
+    "priceMad": 370,
+    "priceEur": 34,
+    "condition": "excellent",
+    "variants": [
+      {
+        "size": "L",
+        "color": {
+          "ary": "بلون الصدا",
+          "ar": "صدئي",
+          "fr": "Rouille",
+          "en": "Rust"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "chest",
+        "cm": 60
+      },
+      {
+        "key": "length",
+        "cm": 77
+      },
+      {
+        "key": "sleeve",
+        "cm": 64
+      }
+    ],
+    "images": [
+      "VY-0007.jpg",
+      "VY-0007-detail.jpg"
+    ]
+  },
+  {
+    "ref": "VY-0008",
+    "sample": true,
+    "category": "skirts",
+    "gender": "women",
+    "name": {
+      "ary": "صاية بنية واسعة من التحت",
+      "ar": "تنورة بنية واسعة",
+      "fr": "Jupe trapèze chocolat",
+      "en": "Chocolate A-line skirt"
+    },
+    "description": {
+      "ary": "صاية متوسطة بالصدايف. وحدة من الصدايف تبدلات.",
+      "ar": "تنورة متوسطة الطول بأزرار، أحدها مستبدل.",
+      "fr": "Jupe midi boutonnée, un bouton remplacé.",
+      "en": "Button-front midi skirt with one replaced button."
+    },
+    "priceMad": 350,
+    "priceEur": 32,
+    "condition": "good",
+    "variants": [
+      {
+        "size": "M",
+        "color": {
+          "ary": "بني غامق",
+          "ar": "بني داكن",
+          "fr": "Chocolat",
+          "en": "Chocolate"
+        },
+        "stock": 1
+      }
+    ],
+    "measurements": [
+      {
+        "key": "waist",
+        "cm": 37
+      },
+      {
+        "key": "hip",
+        "cm": 50
+      },
+      {
+        "key": "length",
+        "cm": 72
+      }
+    ],
+    "images": [
+      "VY-0008.jpg",
+      "VY-0008-detail.jpg"
+    ]
+  }
+]
