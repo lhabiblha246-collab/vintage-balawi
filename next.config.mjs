@@ -18,7 +18,7 @@ export default {
   poweredByHeader: false,
   images: { formats: ["image/avif", "image/webp"] },
   async redirects() {
-    return [{ source: "/", destination: "/ary", permanent: false }];
+    return [{ source: "/", destination: "/ar", permanent: false }, { source: "/ary/:path*", destination: "/ar/:path*", permanent: false }];
   },
   async headers() {
     return [{
