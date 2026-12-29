@@ -15,6 +15,9 @@ const csp = [
 
 /** @type {import('next').NextConfig} */
 export default {
+  // Preview phase: fictional test products are shown (with a test banner and no search indexing).
+  // Before selling, change "true" to "false" here, or set NEXT_PUBLIC_SHOW_SAMPLES=false on the host.
+  env: { NEXT_PUBLIC_SHOW_SAMPLES: process.env.NEXT_PUBLIC_SHOW_SAMPLES || "true" },
   poweredByHeader: false,
   images: { formats: ["image/avif", "image/webp"] },
   async redirects() {
