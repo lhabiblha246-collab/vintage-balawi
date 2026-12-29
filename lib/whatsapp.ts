@@ -5,7 +5,7 @@ import { getDict, type Locale } from "./i18n";
 
 export const whatsappUrl = (message: string) => `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
 
-export type Customer = { name: string; city: string; note: string };
+export type Customer = { name: string; phone: string; city: string; address: string; note: string };
 
 export function orderMessage(lines: CartLine[], products: Product[], locale: Locale, customer?: Customer) {
   const t = getDict(locale);
@@ -19,10 +19,11 @@ export function orderMessage(lines: CartLine[], products: Product[], locale: Loc
       `${t.size}: ${v.size} / ${t.color}: ${localized(v.color, locale)}`,
       `${t.quantity}: ${l.qty}`, `${p.priceMad * l.qty} ${t.currency}`, `${config.siteUrl}/${locale}/product/${p.ref}`);
   }
-  const { mad, eur } = totals(lines, products);
-  out.push("", `${t.total}: ${mad} ${t.currency}${eur === null ? "" : ` (€${eur})`}`);
+  const { mad } = totals(lines, products);
+  out.push("", `${t.total}: ${mad} ${t.currency}`);
   if (customer) {
-    out.push(`${t.yourName}: ${cleanInput(customer.name)}`, `${t.yourCity}: ${cleanInput(customer.city)}`);
+    out.push(`${t.yourName}: ${cleanInput(customer.name)}`, `${t.phone}: ${cleanInput(customer.phone, 20)}`,
+      `${t.city}: ${cleanInput(customer.city)}`, `${t.address}: ${cleanInput(customer.address, 200)}`, t.cod);
     if (cleanInput(customer.note, 300)) out.push(`${t.note}: ${cleanInput(customer.note, 300)}`);
   }
   out.push(t.msgConfirm);

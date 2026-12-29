@@ -67,9 +67,9 @@ const dictionary = {
   "needDetails": "كتب سميتك والمدينة باش ترسل الطلب.",
   "sendOrder": "رسل الطلب فالواتساب",
   "notPaid": "ما كتخلص والو فالموقع. الطلب كيتأكد فالواتساب.",
-  "msgOrder": "السلام VYNTRO BALAWI، بغيت نطلب:",
+  "msgOrder": "السلام VINTAGE.BALAWI، بغيت نطلب:",
   "msgConfirm": "عافاكم أكدو ليا التوفر وثمن التوصيل.",
-  "msgHello": "السلام VYNTRO BALAWI، عندي سؤال.",
+  "msgHello": "السلام VINTAGE.BALAWI، عندي سؤال.",
   "whatsapp": "واتساب",
   "notFound": "هاد الصفحة ما كايناش.",
   "language": "اللغة",
@@ -84,7 +84,10 @@ const dictionary = {
     "knitwear": "التريكو",
     "shirts": "القمايج",
     "coats": "المانطوات",
-    "skirts": "الصايات"
+    "skirts": "الصايات",
+    "pants": "السراول",
+    "shoes": "الصباط",
+    "accessories": "الإكسسوارات"
   },
   "conditions": {
     "excellent": "ممتازة",
@@ -105,7 +108,7 @@ const dictionary = {
     "about": [
       [
         "شكون حنا",
-        "VYNTRO BALAWI متجر ديال الملابس المستعملة و Vintage. كل قطعة كنعرضوها بالقياسات ديالها وحالتها الحقيقية."
+        "VINTAGE.BALAWI متجر ديال الملابس المستعملة و Vintage. كل قطعة كنعرضوها بالقياسات ديالها وحالتها الحقيقية."
       ]
     ],
     "faq": [
@@ -155,7 +158,23 @@ const dictionary = {
       ]
     ],
     "shipping": []
-  }
+  },
+  "unisex": "ملابس للجميع",
+  "vintage": "ملابس Vintage",
+  "streetwear": "ملابس Streetwear",
+  "pants": "السراول",
+  "sweaters": "السويترات",
+  "jackets": "الجاكيطات",
+  "shoesacc": "الصباط والإكسسوارات",
+  "sale": "التخفيضات",
+  "collections": "المجموعات الجديدة",
+  "search": "قلب",
+  "searchPh": "قلب على قطعة...",
+  "minPrice": "أقل ثمن (درهم)",
+  "phone": "التيليفون",
+  "address": "العنوان",
+  "city": "المدينة",
+  "cod": "الخلاص عند التوصيل"
 };
 
 export type Dictionary = typeof dictionary;

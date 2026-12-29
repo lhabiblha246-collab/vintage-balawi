@@ -1,17 +1,25 @@
 import Image from "next/image";
 import Link from "next/link";
-import { categories, localized, products } from "../../lib/catalog";
+import { products, type Product } from "../../lib/catalog";
+import { collections, type Collection } from "../../lib/collections";
 import { BRAND } from "../../lib/config";
 import { getDict, type Locale } from "../../lib/i18n";
 import Grid from "../Grid";
-import Price from "../Price";
 import Soon from "../Soon";
+
+const tiles: [Collection, string][] = [["vintage", "VY-0004.jpg"], ["streetwear", "VY-0005.jpg"], ["jackets", "VY-0001.jpg"], ["men", "men.jpg"], ["women", "women.jpg"], ["pants", "VY-0003.jpg"]];
 
 export default function HomeView({ locale }: { locale: Locale }) {
   const t = getDict(locale);
-  const featured = products.filter((p) => p.featured).slice(0, 2);
-  const popular = products.filter((p) => p.popular).slice(0, 4);
-  const used = categories.filter((c) => products.some((p) => p.category === c));
+  const section = (title: string, items: Product[], to: string, className = "") => items.length > 0 && (
+    <section className={className}>
+      <div className="wrap section">
+        <h2 className="center">{title}</h2>
+        <Grid items={items} locale={locale} />
+        <p className="more"><Link className="btn" href={`/${locale}${to}`}>{t.shopNow}</Link></p>
+      </div>
+    </section>
+  );
   return (
     <>
       <section className="hero">
@@ -23,51 +31,33 @@ export default function HomeView({ locale }: { locale: Locale }) {
           <Link className="btn light" href={`/${locale}/shop`}>{t.shopNow}</Link>
         </div>
       </section>
-      <section className="intro"><p>{t.intro}</p></section>
-      <section className="editorial">
-        {(["men", "women"] as const).map((g) => (
-          <div key={g} className="story">
-            <Link className="frame" href={`/${locale}/${g}`} aria-label={t[g]}><Image className="img" src={`/photos/${g}.jpg`} alt="" fill sizes="(max-width: 900px) 100vw, 55vw" /></Link>
-            <h2>{t[g]}</h2>
-            <Link className="link" href={`/${locale}/${g}`}>{t.shopNow}</Link>
-          </div>
-        ))}
-      </section>
       {products.length === 0 ? <section className="wrap section"><Soon locale={locale} /></section> : (
         <>
+          {section(t.newIn, [...products].reverse().slice(0, 4), "/shop")}
           <section className="wrap section">
-            <h2 className="center">{t.newIn}</h2>
-            <Grid items={[...products].reverse().slice(0, 8)} locale={locale} />
-          </section>
-          {featured.length > 0 && (
-            <section className="wrap section">
-              <h2 className="center">{t.rare}</h2>
-              {featured.map((p) => (
-                <div key={p.ref} className="feature">
-                  <div className="frame"><Image className="img" src={`/photos/${p.images[0]}`} alt={localized(p.name, locale)} fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
-                  <div>
-                    <h3>{localized(p.name, locale)}</h3>
-                    <p>{localized(p.description, locale)}</p>
-                    <p><Price mad={p.priceMad} eur={p.priceEur} locale={locale} /></p>
-                    <Link className="btn solid" href={`/${locale}/product/${p.ref}`}>{t.view}</Link>
-                  </div>
-                </div>
+            <h2 className="center">{t.collections}</h2>
+            <div className="tiles">
+              {tiles.map(([key, photo]) => (
+                <Link key={key} className="tile" href={`/${locale}/c/${key}`}>
+                  <Image className="img" src={`/photos/${photo}`} alt="" fill sizes="(max-width: 700px) 50vw, 33vw" />
+                  <span>{t[key]}</span>
+                </Link>
               ))}
-            </section>
-          )}
-          {popular.length > 0 && (
-            <section className="popular"><div className="wrap section"><h2 className="center">{t.popular}</h2><Grid items={popular} locale={locale} /></div></section>
-          )}
-          <section className="curated">
-            <div className="wrap section">
-              <h2>{t.discover}</h2>
-              <div className="chips">
-                {used.map((c) => <Link key={c} className="btn light" href={`/${locale}/category/${c}`}>{t.categories[c]}</Link>)}
-              </div>
             </div>
           </section>
+          {section(t.popular, products.filter((p) => p.popular).slice(0, 4), "/shop", "popular")}
+          {section(t.sale, products.filter(collections.sale).slice(0, 4), "/c/sale")}
         </>
       )}
+      <section className="curated">
+        <div className="wrap section">
+          <h2>{t.cod}</h2>
+          <p className="sub">{t.shipNote}</p>
+          <div className="chips">
+            {(["unisex", "sweaters", "shoesacc"] as const).map((k) => <Link key={k} className="btn light" href={`/${locale}/c/${k}`}>{t[k]}</Link>)}
+          </div>
+        </div>
+      </section>
     </>
   );
 }

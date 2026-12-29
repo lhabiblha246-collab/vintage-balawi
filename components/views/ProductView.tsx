@@ -48,7 +48,7 @@ export default function ProductView({ locale, productRef }: { locale: Locale; pr
         </div>
         <div className="info">
           <h1>{name}</h1>
-          <p className="big"><Price mad={p.priceMad} eur={p.priceEur} locale={locale} /></p>
+          <p className="big"><Price mad={p.priceMad} old={p.oldPriceMad} locale={locale} /></p>
           <p className={v.stock ? "stock" : "stock sold"}>{v.stock === 0 ? t.sold : v.stock === 1 ? t.oneOnly : t.available}</p>
           <fieldset><legend>{t.color}</legend>
             {colors.map((c) => <button key={c} className="option" aria-pressed={colorName(variant) === c} onClick={() => pick(v.size, c)}>{c}</button>)}

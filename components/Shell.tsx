@@ -16,7 +16,7 @@ function Chrome({ locale, children }: { locale: Locale; children: ReactNode }) {
 
   const count = cart.reduce((n, l) => n + l.qty, 0);
   const rest = path.replace(/^\/[^/]+/, "");
-  const nav: [string, string][] = [["", t.home], ["/shop", t.shop], ["/men", t.men], ["/women", t.women], ["/about", t.about], ["/contact", t.contact]];
+  const nav: [string, string][] = [["", t.home], ["/shop", t.shop], ...(["men", "women", "unisex", "vintage", "streetwear", "pants", "sweaters", "jackets", "shoesacc", "sale"] as const).map((k): [string, string] => [`/c/${k}`, t[k]]), ["/contact", t.contact]];
   const links = nav.map(([to, label]) => (
     <Link key={to} href={`/${locale}${to}`} aria-current={rest === to ? "page" : undefined}>{label}</Link>
   ));
@@ -35,8 +35,9 @@ function Chrome({ locale, children }: { locale: Locale; children: ReactNode }) {
       <header className="header">
         <div className="bar">
           <button className="burger" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? t.close : t.menu}</button>
-          <Link className="logo" dir="ltr" href={`/${locale}`}>{BRAND}</Link>
+          <Link className="logo" dir="ltr" href={`/${locale}`} aria-label={BRAND}><img src="/logo.svg" alt="" /><span>{BRAND}</span></Link>
           <div className="actions">
+            <Link href={`/${locale}/search`} aria-label={t.search}>⌕</Link>
             <Link href={`/${locale}/wishlist`} aria-label={t.wishlist}><span className="word">{t.wishlist} </span>♡ {wishlist.length}</Link>
             <Link href={`/${locale}/cart`}>{t.cart} ({count})</Link>
           </div>

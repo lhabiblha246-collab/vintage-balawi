@@ -20,7 +20,7 @@ export default function InfoView({ locale, page }: { locale: Locale; page: InfoP
           {data.shipping.length ? (
             <dl>{data.shipping.map((s) => <div key={s.zone}><dt>{s.zone} ({s.delay})</dt><dd>{s.priceMad} {t.currency}</dd></div>)}</dl>
           ) : <p>{t.shippingPending}</p>}
-          <p>{data.returns?.[locale] || data.returns?.ary || t.returnsPending}</p>
+          <p>{data.returns?.[locale] || data.returns?.ar || t.returnsPending}</p>
         </>
       )}
       {(page === "contact" || page === "shipping") && (

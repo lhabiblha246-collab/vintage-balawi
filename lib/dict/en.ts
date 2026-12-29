@@ -1,16 +1,16 @@
 import type { Dictionary } from "./ary";
 
 export const en: Dictionary = {
-  "tagline": "Style stays. Fashion renews.",
-  "headline": "Distinctive pieces. Elegance that never dates.",
+  "tagline": "Yesterday's style, worn today.",
+  "headline": "Vintage pieces, carefully picked",
   "intro": "Second-hand clothing chosen one piece at a time, measured by hand and described as it is.",
   "home": "Home",
   "shop": "Shop",
   "men": "Men",
   "women": "Women",
-  "newIn": "New in",
+  "newIn": "Latest arrivals",
   "rare": "Rare vintage finds",
-  "popular": "Most requested",
+  "popular": "Best sellers",
   "discover": "Discover the collection",
   "about": "About",
   "contact": "Contact",
@@ -22,7 +22,7 @@ export const en: Dictionary = {
   "close": "Close",
   "cart": "Cart",
   "wishlist": "Wishlist",
-  "shopNow": "Shop the collection",
+  "shopNow": "Shop now",
   "view": "View piece",
   "all": "All",
   "category": "Category",
@@ -62,22 +62,22 @@ export const en: Dictionary = {
   "emptyWish": "Nothing saved yet.",
   "remove": "Remove",
   "total": "Total",
-  "shipNote": "Shipping is not included. We confirm its cost before you confirm the order.",
+  "shipNote": "Delivery to every city in Morocco. We confirm the fee and delay on WhatsApp before shipping.",
   "yourName": "Your name",
   "yourCity": "City and country",
   "note": "Note (optional)",
-  "needDetails": "Enter your name and city to send the order.",
+  "needDetails": "Enter your name, a valid phone number, city and address.",
   "sendOrder": "Send order on WhatsApp",
-  "notPaid": "No payment is taken on this site. Your order is confirmed on WhatsApp.",
-  "msgOrder": "Hello VYNTRO BALAWI, I would like to order:",
+  "notPaid": "Cash on delivery: you pay when you receive your order.",
+  "msgOrder": "Hello VINTAGE.BALAWI, I would like to order:",
   "msgConfirm": "Please confirm availability and shipping cost.",
-  "msgHello": "Hello VYNTRO BALAWI, I have a question.",
+  "msgHello": "Hello VINTAGE.BALAWI, I have a question.",
   "whatsapp": "WhatsApp",
   "notFound": "Page not found.",
   "language": "Language",
   "follow": "Instagram",
   "returnsPending": "Return conditions are confirmed on WhatsApp before you confirm your order.",
-  "shippingPending": "Cost and delivery time depend on destination and are confirmed before you order.",
+  "shippingPending": "We deliver to every city in Morocco. Fee and delay depend on the city and are confirmed on WhatsApp. Cash on delivery.",
   "categories": {
     "jackets": "Jackets",
     "tshirts": "T-shirts",
@@ -86,7 +86,10 @@ export const en: Dictionary = {
     "knitwear": "Knitwear",
     "shirts": "Shirts",
     "coats": "Coats",
-    "skirts": "Skirts"
+    "skirts": "Skirts",
+    "pants": "Trousers",
+    "shoes": "Shoes",
+    "accessories": "Accessories"
   },
   "conditions": {
     "excellent": "Excellent",
@@ -107,7 +110,7 @@ export const en: Dictionary = {
     "about": [
       [
         "About",
-        "VYNTRO BALAWI is a second-hand and vintage clothing store. Every piece is shown with its measurements and true condition."
+        "VINTAGE.BALAWI is a second-hand and vintage clothing store. Every piece is shown with its measurements and true condition."
       ]
     ],
     "faq": [
@@ -116,8 +119,8 @@ export const en: Dictionary = {
         "Add pieces to your cart, enter your name and city, then send the order on WhatsApp."
       ],
       [
-        "Do I pay on the site?",
-        "No. Confirmation and payment are agreed on WhatsApp."
+        "How do I pay?",
+        "Cash on delivery."
       ],
       [
         "How do I choose a size?",
@@ -131,7 +134,7 @@ export const en: Dictionary = {
     "privacy": [
       [
         "What you type",
-        "Name, city and note go into the WhatsApp message you send yourself. The site does not store them on any server."
+        "Name, phone, city, address and note go into the WhatsApp message you send yourself. The site stores them on no server."
       ],
       [
         "Browser storage",
@@ -157,5 +160,21 @@ export const en: Dictionary = {
       ]
     ],
     "shipping": []
-  }
+  },
+  "unisex": "Unisex",
+  "vintage": "Vintage",
+  "streetwear": "Streetwear",
+  "pants": "Trousers",
+  "sweaters": "Sweaters & hoodies",
+  "jackets": "Jackets & coats",
+  "shoesacc": "Shoes & accessories",
+  "sale": "Sale",
+  "collections": "New collections",
+  "search": "Search",
+  "searchPh": "Search for a piece...",
+  "minPrice": "Minimum price (MAD)",
+  "phone": "Phone",
+  "address": "Address",
+  "city": "City",
+  "cod": "Cash on delivery"
 };

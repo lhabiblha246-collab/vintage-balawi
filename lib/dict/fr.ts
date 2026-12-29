@@ -1,16 +1,16 @@
 import type { Dictionary } from "./ary";
 
 export const fr: Dictionary = {
-  "tagline": "Le style reste, la mode se réinvente.",
-  "headline": "Des pièces uniques, une élégance intemporelle.",
+  "tagline": "Le style d'hier, pour aujourd'hui.",
+  "headline": "Des pièces vintage choisies avec soin",
   "intro": "Des vêtements de seconde main choisis un par un, mesurés à la main et décrits tels qu'ils sont.",
   "home": "Accueil",
   "shop": "Boutique",
   "men": "Homme",
   "women": "Femme",
-  "newIn": "Nouveautés",
+  "newIn": "Derniers articles",
   "rare": "Pièces vintage rares",
-  "popular": "Les plus demandés",
+  "popular": "Meilleures ventes",
   "discover": "Découvrir la collection",
   "about": "À propos",
   "contact": "Contact",
@@ -22,7 +22,7 @@ export const fr: Dictionary = {
   "close": "Fermer",
   "cart": "Panier",
   "wishlist": "Favoris",
-  "shopNow": "Voir la collection",
+  "shopNow": "Acheter maintenant",
   "view": "Voir la pièce",
   "all": "Tout",
   "category": "Catégorie",
@@ -62,22 +62,22 @@ export const fr: Dictionary = {
   "emptyWish": "Aucun favori pour le moment.",
   "remove": "Retirer",
   "total": "Total",
-  "shipNote": "La livraison n'est pas incluse ; son prix vous est confirmé avant validation.",
+  "shipNote": "Livraison dans toutes les villes du Maroc. Le prix et le délai vous sont confirmés sur WhatsApp avant l'envoi.",
   "yourName": "Votre nom",
   "yourCity": "Ville et pays",
   "note": "Note (facultative)",
-  "needDetails": "Indiquez votre nom et votre ville pour envoyer la commande.",
+  "needDetails": "Indiquez votre nom, un téléphone valide, la ville et l'adresse.",
   "sendOrder": "Envoyer la commande sur WhatsApp",
-  "notPaid": "Aucun paiement sur le site. La commande se confirme sur WhatsApp.",
-  "msgOrder": "Bonjour VYNTRO BALAWI, je souhaite commander :",
+  "notPaid": "Paiement à la livraison : vous payez à la réception.",
+  "msgOrder": "Bonjour VINTAGE.BALAWI, je souhaite commander :",
   "msgConfirm": "Merci de confirmer la disponibilité et les frais de livraison.",
-  "msgHello": "Bonjour VYNTRO BALAWI, j'ai une question.",
+  "msgHello": "Bonjour VINTAGE.BALAWI, j'ai une question.",
   "whatsapp": "WhatsApp",
   "notFound": "Page introuvable.",
   "language": "Langue",
   "follow": "Instagram",
   "returnsPending": "Les conditions de retour vous sont confirmées sur WhatsApp avant validation.",
-  "shippingPending": "Le prix et le délai dépendent de la destination et sont confirmés avant la commande.",
+  "shippingPending": "Nous livrons dans toutes les villes du Maroc. Le prix et le délai dépendent de la ville et sont confirmés sur WhatsApp. Paiement à la livraison.",
   "categories": {
     "jackets": "Vestes",
     "tshirts": "T-shirts",
@@ -86,7 +86,10 @@ export const fr: Dictionary = {
     "knitwear": "Mailles",
     "shirts": "Chemises",
     "coats": "Manteaux",
-    "skirts": "Jupes"
+    "skirts": "Jupes",
+    "pants": "Pantalons",
+    "shoes": "Chaussures",
+    "accessories": "Accessoires"
   },
   "conditions": {
     "excellent": "Excellent",
@@ -107,7 +110,7 @@ export const fr: Dictionary = {
     "about": [
       [
         "À propos",
-        "VYNTRO BALAWI est une boutique de vêtements de seconde main et vintage. Chaque pièce est présentée avec ses mesures et son état réel."
+        "VINTAGE.BALAWI est une boutique de vêtements de seconde main et vintage. Chaque pièce est présentée avec ses mesures et son état réel."
       ]
     ],
     "faq": [
@@ -116,8 +119,8 @@ export const fr: Dictionary = {
         "Ajoutez les pièces au panier, indiquez votre nom et ville, puis envoyez la commande sur WhatsApp."
       ],
       [
-        "Puis-je payer sur le site ?",
-        "Non. La confirmation et le paiement se conviennent sur WhatsApp."
+        "Comment payer ?",
+        "Paiement à la livraison."
       ],
       [
         "Comment choisir la taille ?",
@@ -131,7 +134,7 @@ export const fr: Dictionary = {
     "privacy": [
       [
         "Les informations saisies",
-        "Nom, ville et note sont placés dans le message WhatsApp que vous envoyez vous-même. Le site ne les enregistre sur aucun serveur."
+        "Nom, téléphone, ville, adresse et note sont placés dans le message WhatsApp que vous envoyez vous-même. Le site ne les enregistre sur aucun serveur."
       ],
       [
         "Stockage du navigateur",
@@ -157,5 +160,21 @@ export const fr: Dictionary = {
       ]
     ],
     "shipping": []
-  }
+  },
+  "unisex": "Unisexe",
+  "vintage": "Vintage",
+  "streetwear": "Streetwear",
+  "pants": "Pantalons",
+  "sweaters": "Pulls et sweats",
+  "jackets": "Vestes et manteaux",
+  "shoesacc": "Chaussures et accessoires",
+  "sale": "Promotions",
+  "collections": "Nouvelles collections",
+  "search": "Recherche",
+  "searchPh": "Chercher une pièce...",
+  "minPrice": "Prix minimum (MAD)",
+  "phone": "Téléphone",
+  "address": "Adresse",
+  "city": "Ville",
+  "cod": "Paiement à la livraison"
 };

@@ -50,7 +50,11 @@
       "VY-0001-detail.jpg"
     ],
     "popular": true,
-    "featured": true
+    "featured": true,
+    "styles": [
+      "vintage",
+      "streetwear"
+    ]
   },
   {
     "ref": "VY-0002",
@@ -101,7 +105,11 @@
     "images": [
       "VY-0002.jpg",
       "VY-0002-detail.jpg"
-    ]
+    ],
+    "styles": [
+      "streetwear"
+    ],
+    "oldPriceMad": 380
   },
   {
     "ref": "VY-0003",
@@ -153,7 +161,11 @@
       "VY-0003.jpg",
       "VY-0003-detail.jpg"
     ],
-    "popular": true
+    "popular": true,
+    "styles": [
+      "vintage",
+      "streetwear"
+    ]
   },
   {
     "ref": "VY-0004",
@@ -206,7 +218,10 @@
       "VY-0004-detail.jpg"
     ],
     "popular": true,
-    "featured": true
+    "featured": true,
+    "styles": [
+      "vintage"
+    ]
   },
   {
     "ref": "VY-0005",
@@ -257,6 +272,9 @@
     "images": [
       "VY-0005.jpg",
       "VY-0005-detail.jpg"
+    ],
+    "styles": [
+      "streetwear"
     ]
   },
   {
@@ -308,7 +326,11 @@
     "images": [
       "VY-0006.jpg",
       "VY-0006-detail.jpg"
-    ]
+    ],
+    "styles": [
+      "vintage"
+    ],
+    "oldPriceMad": 560
   },
   {
     "ref": "VY-0007",
@@ -359,6 +381,9 @@
     "images": [
       "VY-0007.jpg",
       "VY-0007-detail.jpg"
+    ],
+    "styles": [
+      "vintage"
     ]
   },
   {
@@ -410,6 +435,9 @@
     "images": [
       "VY-0008.jpg",
       "VY-0008-detail.jpg"
+    ],
+    "styles": [
+      "vintage"
     ]
   }
 ]

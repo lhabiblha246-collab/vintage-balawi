@@ -3,21 +3,22 @@ import samples from "../data/samples.json";
 import { config } from "./config";
 import type { Locale } from "./i18n";
 
-export const categories = ["jackets", "tshirts", "hoodies", "denim", "knitwear", "shirts", "coats", "skirts"] as const;
+export const categories = ["jackets", "tshirts", "hoodies", "denim", "knitwear", "shirts", "coats", "skirts", "pants", "shoes", "accessories"] as const;
 export type Category = (typeof categories)[number];
 export type Condition = "excellent" | "very-good" | "good";
 export type MeasureKey = "chest" | "length" | "sleeve" | "waist" | "rise" | "inseam" | "hip" | "shoulders";
-export type Text = { ary: string; ar?: string; fr?: string; en?: string };
+export type Text = { ar: string; ary?: string; fr?: string; en?: string };
 export type Variant = { size: string; color: Text; stock: number };
 export type Product = {
   ref: string; sample?: boolean; category: Category; gender: "men" | "women" | "unisex";
   name: Text; description: Text; brand?: string;
-  priceMad: number; priceEur?: number; condition: Condition;
+  priceMad: number; priceEur?: number; oldPriceMad?: number; condition: Condition;
+  styles?: ("vintage" | "streetwear")[];
   variants: Variant[]; measurements: { key: MeasureKey; cm: number }[]; images: string[];
   featured?: boolean; popular?: boolean;
 };
 
-export const localized = (t: Text, locale: Locale) => t[locale] || t.ary;
+export const localized = (t: Text, locale: Locale) => t[locale] || t.ar;
 
 /** Returns a list of problems; an empty list means the product data is valid. */
 export function validateProducts(list: unknown): string[] {
@@ -30,15 +31,15 @@ export function validateProducts(list: unknown): string[] {
     if (!p?.ref || !/^[A-Za-z0-9-]+$/.test(p.ref)) bad("ref must use letters, digits and hyphens");
     else if (seen.has(p.ref)) bad("duplicate ref");
     else seen.add(p.ref);
-    if (!p.name?.ary) bad("name.ary is required");
-    if (!p.description?.ary) bad("description.ary is required");
+    if (!p.name?.ar) bad("name.ar is required");
+    if (!p.description?.ar) bad("description.ar is required");
     if (!categories.includes(p.category as Category)) bad(`category must be one of ${categories.join(", ")}`);
     if (!["men", "women", "unisex"].includes(p.gender ?? "")) bad("gender must be men, women or unisex");
     if (!["excellent", "very-good", "good"].includes(p.condition ?? "")) bad("condition must be excellent, very-good or good");
     if (!(typeof p.priceMad === "number" && p.priceMad > 0)) bad("priceMad must be a positive number");
     if (p.priceEur !== undefined && !(p.priceEur > 0)) bad("priceEur must be positive");
-    if (!p.variants?.length || p.variants.some((v) => !v.size || !v.color?.ary || !Number.isInteger(v.stock) || v.stock < 0))
-      bad("each variant needs size, color.ary and a whole-number stock");
+    if (!p.variants?.length || p.variants.some((v) => !v.size || !v.color?.ar || !Number.isInteger(v.stock) || v.stock < 0))
+      bad("each variant needs size, color.ar and a whole-number stock");
     if (!p.images?.length || p.images.some((f) => !/^[\w-]+\.(jpe?g|png|webp)$/i.test(f))) bad("images must be file names from public/photos");
     if (!Array.isArray(p.measurements) || p.measurements.some((m) => !(m.cm > 0))) bad("measurements need positive cm values");
   });
