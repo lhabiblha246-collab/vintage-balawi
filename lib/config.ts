@@ -1,4 +1,4 @@
-export const BRAND = "VINTAGE.BALAWI";
+export const BRAND = "VINTAGE 3ACHA9A";
 
 const vercelHost = process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
 

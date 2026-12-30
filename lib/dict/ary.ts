@@ -67,9 +67,9 @@ const dictionary = {
   "needDetails": "كتب سميتك والمدينة باش ترسل الطلب.",
   "sendOrder": "رسل الطلب فالواتساب",
   "notPaid": "ما كتخلص والو فالموقع. الطلب كيتأكد فالواتساب.",
-  "msgOrder": "السلام VINTAGE.BALAWI، بغيت نطلب:",
+  "msgOrder": "السلام VINTAGE 3ACHA9A، بغيت نطلب:",
   "msgConfirm": "عافاكم أكدو ليا التوفر وثمن التوصيل.",
-  "msgHello": "السلام VINTAGE.BALAWI، عندي سؤال.",
+  "msgHello": "السلام VINTAGE 3ACHA9A، عندي سؤال.",
   "whatsapp": "واتساب",
   "notFound": "هاد الصفحة ما كايناش.",
   "language": "اللغة",
@@ -108,7 +108,7 @@ const dictionary = {
     "about": [
       [
         "شكون حنا",
-        "VINTAGE.BALAWI متجر ديال الملابس المستعملة و Vintage. كل قطعة كنعرضوها بالقياسات ديالها وحالتها الحقيقية."
+        "VINTAGE 3ACHA9A متجر ديال الملابس المستعملة و Vintage. كل قطعة كنعرضوها بالقياسات ديالها وحالتها الحقيقية."
       ]
     ],
     "faq": [

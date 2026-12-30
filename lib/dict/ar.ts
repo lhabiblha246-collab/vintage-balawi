@@ -69,9 +69,9 @@ export const ar: Dictionary = {
   "needDetails": "أدخل الاسم ورقم هاتف صحيح والمدينة والعنوان.",
   "sendOrder": "أرسل الطلب عبر واتساب",
   "notPaid": "الأداء عند الاستلام: تدفع فقط عند توصلك بالطلب.",
-  "msgOrder": "مرحبا VINTAGE.BALAWI، أريد طلب:",
+  "msgOrder": "مرحبا VINTAGE 3ACHA9A، أريد طلب:",
   "msgConfirm": "أرجو تأكيد التوفر وتكلفة الشحن.",
-  "msgHello": "مرحبا VINTAGE.BALAWI، لدي سؤال.",
+  "msgHello": "مرحبا VINTAGE 3ACHA9A، لدي سؤال.",
   "whatsapp": "واتساب",
   "notFound": "هذه الصفحة غير موجودة.",
   "language": "اللغة",
@@ -110,7 +110,7 @@ export const ar: Dictionary = {
     "about": [
       [
         "من نحن",
-        "VINTAGE.BALAWI متجر للملابس المستعملة والعتيقة. نعرض كل قطعة بقياساتها وحالتها الحقيقية."
+        "VINTAGE 3ACHA9A متجر للملابس المستعملة والعتيقة. نعرض كل قطعة بقياساتها وحالتها الحقيقية."
       ]
     ],
     "faq": [

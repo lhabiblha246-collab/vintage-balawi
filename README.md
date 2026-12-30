@@ -1,4 +1,4 @@
-# VINTAGE.BALAWI
+# VINTAGE 3ACHA9A
 
 Next.js 15 store: Arabic, French and English; product pages, cart, wishlist, WhatsApp ordering.
 
@@ -46,7 +46,7 @@ Edit `data/store.json`:
 ## GitHub and Vercel
 1. Create an empty repository on github.com, then in this folder:
 
-       git init && git add . && git commit -m "VINTAGE.BALAWI store"
+       git init && git add . && git commit -m "VINTAGE 3ACHA9A store"
        git branch -M main
        git remote add origin https://github.com/YOUR-NAME/vintage-balawi.git
        git push -u origin main

@@ -69,9 +69,9 @@ export const en: Dictionary = {
   "needDetails": "Enter your name, a valid phone number, city and address.",
   "sendOrder": "Send order on WhatsApp",
   "notPaid": "Cash on delivery: you pay when you receive your order.",
-  "msgOrder": "Hello VINTAGE.BALAWI, I would like to order:",
+  "msgOrder": "Hello VINTAGE 3ACHA9A, I would like to order:",
   "msgConfirm": "Please confirm availability and shipping cost.",
-  "msgHello": "Hello VINTAGE.BALAWI, I have a question.",
+  "msgHello": "Hello VINTAGE 3ACHA9A, I have a question.",
   "whatsapp": "WhatsApp",
   "notFound": "Page not found.",
   "language": "Language",
@@ -110,7 +110,7 @@ export const en: Dictionary = {
     "about": [
       [
         "About",
-        "VINTAGE.BALAWI is a second-hand and vintage clothing store. Every piece is shown with its measurements and true condition."
+        "VINTAGE 3ACHA9A is a second-hand and vintage clothing store. Every piece is shown with its measurements and true condition."
       ]
     ],
     "faq": [
